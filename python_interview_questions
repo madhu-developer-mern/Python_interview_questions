@@ -1,0 +1,1620 @@
+Python Fundamentals
+What are the key characteristics of Python?
+Is Python compiled or interpreted?
+What happens internally when you execute a Python file?
+What is Python bytecode?
+What is the purpose of the __pycache__ directory?
+What are .pyc files?
+What is the Python Virtual Machine?
+What are Python's built-in data types?
+What is the difference between mutable and immutable objects?
+Which built-in Python types are mutable?
+Which built-in Python types are immutable?
+What is the difference between a list and a tuple?
+When would you prefer a tuple over a list?
+What is the difference between a set and a list?
+What is the difference between set and frozenset?
+What is the difference between a dictionary and a list?
+How does dictionary lookup work internally?
+What is hashing?
+What makes an object hashable?
+Why can a tuple be a dictionary key but a list cannot?
+Can every tuple be used as a dictionary key?
+What happens when two dictionary keys have the same hash?
+What is hash collision?
+How does Python handle hash collisions?
+What is the difference between == and is?
+What is object identity?
+What does the id() function return?
+What is None?
+Why should None normally be compared using is?
+What are truthy and falsy values?
+What is short-circuit evaluation?
+What is the difference between and and &?
+What is the difference between or and |?
+What is operator precedence?
+What is chained comparison in Python?
+What is unpacking?
+What is extended iterable unpacking?
+What are positional arguments?
+What are keyword arguments?
+What are default arguments?
+What are keyword-only arguments?
+What are positional-only arguments?
+What are *args and **kwargs?
+How does Python resolve function arguments?
+What problems can occur with mutable default arguments?
+How would you safely define a function with a mutable default value?
+What is variable scope?
+What is LEGB scope resolution?
+What is the difference between local, enclosing, global, and built-in scope?
+What does the global keyword do?
+What does the nonlocal keyword do?
+What is variable shadowing?
+What is duck typing?
+What is dynamic typing?
+What is strong typing?
+Is Python strongly typed or weakly typed?
+What is type coercion?
+What is explicit type conversion?
+What is slicing?
+What does negative indexing mean?
+What happens when a slice goes out of range?
+What is the difference between shallow copying and assignment?
+What is the difference between copy.copy() and copy.deepcopy()?
+When can deep copy be dangerous or expensive?
+What are comprehensions?
+What are list comprehensions?
+What are dictionary comprehensions?
+What are set comprehensions?
+What are generator expressions?
+When should you avoid overly complex comprehensions?
+2. Strings and Collections
+Are Python strings mutable or immutable?
+Why are strings immutable?
+How does string interning work?
+What is the difference between str and bytes?
+What is Unicode?
+What is UTF-8?
+What are encoding and decoding?
+What happens when encoding fails?
+What is the difference between split() and partition()?
+What is the difference between find() and index()?
+Why is "".join() generally preferred over repeated string concatenation?
+What is an f-string?
+What advantages do f-strings have?
+What is raw string syntax?
+What is the difference between list.append() and list.extend()?
+What is the difference between remove(), pop(), and del?
+What is the complexity of list lookup by index?
+What is the complexity of searching a list?
+What is the complexity of appending to a Python list?
+How does a Python list grow internally?
+Why is inserting at the start of a list expensive?
+How does deque differ from a list?
+When would you use collections.deque?
+What is defaultdict?
+What is Counter?
+What is OrderedDict?
+Is OrderedDict still useful now that dictionaries preserve insertion order?
+What is ChainMap?
+What is namedtuple?
+How does namedtuple differ from a dataclass?
+3. Functions
+Are functions first-class objects in Python?
+What does first-class function mean?
+Can functions be passed as arguments?
+Can functions return other functions?
+What is a higher-order function?
+What is a lambda function?
+When should lambda functions be avoided?
+What are closures?
+How does a closure retain state?
+What is late binding in closures?
+What problems can late binding create in loops?
+What is recursion?
+What limits recursion in Python?
+What is Python's recursion limit?
+Does Python optimize tail recursion?
+Why doesn't Python support tail-call optimization by default?
+What are function annotations?
+Are Python type annotations enforced at runtime?
+What is the difference between Callable, Protocol, and normal interfaces?
+How would you type a function that accepts another function?
+What is functools.partial?
+What is functools.lru_cache?
+When should lru_cache not be used?
+What is memoization?
+How is memoization different from application-level caching?
+4. Iterators and Generators
+What is an iterable?
+What is an iterator?
+What is the difference between iterable and iterator?
+What methods define the iterator protocol?
+What does iter() do?
+What does next() do?
+What is StopIteration?
+What is a generator?
+How does a generator differ from a normal function?
+What does yield do?
+What happens to local variables when a generator yields?
+What is lazy evaluation?
+What are the advantages of generators?
+When can generators improve memory usage?
+When can generators make debugging harder?
+What is yield from?
+What is send() on generators?
+What is throw() on generators?
+What is close() on generators?
+What is a generator pipeline?
+How would you process a 100 GB file in Python?
+What is the difference between a generator expression and list comprehension?
+What is itertools?
+Which itertools functions have you used in production?
+How would you build a custom iterator?
+5. Decorators
+What is a decorator?
+How do decorators work internally?
+Why are decorators possible in Python?
+How do decorators with arguments work?
+How would you write a decorator that accepts parameters?
+What is functools.wraps?
+Why should functools.wraps be used?
+What problems occur if wraps is not used?
+Can multiple decorators be applied to one function?
+In what order are multiple decorators executed?
+What are class decorators?
+Can decorators be used for authorization?
+Can decorators be used for logging?
+Can decorators be used for retries?
+How would you write a retry decorator?
+How would you write an execution-time decorator?
+How would you make a decorator work with both sync and async functions?
+6. Exception Handling
+What is exception handling?
+What is the difference between syntax errors and exceptions?
+How do try, except, else, and finally work?
+When does the else block execute?
+When does finally execute?
+Can a finally block override a return statement?
+What are custom exceptions?
+When should you create custom exception classes?
+What is exception chaining?
+What does raise from do?
+What is the difference between raise and raise e?
+Why should you avoid except Exception: in some situations?
+Why is bare except: dangerous?
+What is BaseException?
+Why don't you normally catch BaseException?
+How would you structure exceptions in a large application?
+Should domain exceptions know about HTTP status codes?
+How do you log an exception while preserving the traceback?
+What is a traceback?
+How would you debug an intermittent production exception?
+7. Context Managers
+What is a context manager?
+What does the with statement do?
+What are __enter__ and __exit__?
+How does a context manager handle exceptions?
+What is contextlib.contextmanager?
+How would you write a custom context manager?
+What is ExitStack?
+What is an async context manager?
+What methods does an async context manager implement?
+Where have you used context managers in production?
+8. Python OOP Fundamentals
+What is object-oriented programming?
+What is a class?
+What is an object?
+What is an instance?
+What is the difference between class and instance attributes?
+What is self?
+Why does Python explicitly pass self?
+What is __init__?
+Is __init__ a constructor?
+What is __new__?
+What is the difference between __new__ and __init__?
+When would you override __new__?
+What is encapsulation?
+Does Python provide truly private variables?
+What does a single underscore mean?
+What does double underscore mean?
+What is name mangling?
+What is abstraction?
+What is inheritance?
+What is polymorphism?
+What is method overriding?
+Does Python support method overloading?
+How do you implement method-overloading-like behavior in Python?
+What is composition?
+What is aggregation?
+Composition vs inheritance: when would you use each?
+What is coupling?
+What is cohesion?
+9. Advanced OOP
+What is single inheritance?
+What is multiple inheritance?
+What is multilevel inheritance?
+What is hierarchical inheritance?
+What is hybrid inheritance?
+What problems can multiple inheritance create?
+What is the diamond problem?
+How does Python solve the diamond problem?
+What is MRO?
+How does C3 linearization work conceptually?
+How can you inspect a class's MRO?
+What does super() do?
+Why is super() preferable to explicitly calling the parent class?
+How does super() behave with multiple inheritance?
+What is a static method?
+What is a class method?
+What is an instance method?
+When would you use @staticmethod?
+When would you use @classmethod?
+What are alternative constructors?
+How can class methods implement alternative constructors?
+What is a property?
+Why would you use @property?
+What are property setters?
+What are descriptors?
+How does property use the descriptor protocol?
+What methods define a descriptor?
+What is the difference between data and non-data descriptors?
+What is an abstract base class?
+What is the abc module?
+What does @abstractmethod do?
+Can an abstract class contain concrete methods?
+What is an interface in Python?
+How would you implement an interface using ABC?
+How does Protocol differ from ABC?
+What is structural typing?
+What is nominal typing?
+What is a mixin?
+When do mixins become an anti-pattern?
+What are dataclasses?
+What problems do dataclasses solve?
+What is frozen=True in a dataclass?
+What is slots=True in a dataclass?
+What is __slots__?
+How does __slots__ reduce memory usage?
+What disadvantages does __slots__ have?
+What are magic methods or dunder methods?
+How would you overload operators?
+What is __repr__?
+What is __str__?
+What is the difference between __repr__ and __str__?
+What is __eq__?
+What is __hash__?
+What happens to __hash__ when __eq__ is overridden?
+What is __call__?
+Why might you create a callable object?
+What is __getattr__?
+What is __getattribute__?
+What is the difference between __getattr__ and __getattribute__?
+What is __setattr__?
+What is a metaclass?
+What is the default metaclass in Python?
+What happens when a class itself is created?
+When would you use a metaclass?
+What alternatives should you consider before using metaclasses?
+10. SOLID and Design Principles
+Explain the Single Responsibility Principle using Python.
+Explain the Open/Closed Principle.
+Explain the Liskov Substitution Principle.
+Explain the Interface Segregation Principle.
+Explain the Dependency Inversion Principle.
+How would you identify an SRP violation in a Django service?
+How would you decouple business logic from Django views?
+What is dependency injection?
+Does Python require a DI framework?
+How do you implement dependency injection in Python?
+What is inversion of control?
+What is separation of concerns?
+What is DRY?
+When can excessive DRY become harmful?
+What is KISS?
+What is YAGNI?
+What is clean architecture?
+What is hexagonal architecture?
+What is ports-and-adapters architecture?
+How would you organize a large Django application using clean architecture?
+11. Design Patterns in Python
+What is the Factory pattern?
+Where would you use Factory in Python?
+What is Abstract Factory?
+What is Builder pattern?
+What is Strategy pattern?
+How would you implement Strategy using Python functions?
+What is Observer pattern?
+How does Observer relate to Django signals?
+What is Repository pattern?
+Should Repository pattern always be used with Django ORM?
+What is Unit of Work pattern?
+What is Adapter pattern?
+What is Facade pattern?
+What is Proxy pattern?
+What is Decorator pattern?
+How is the design-pattern Decorator different from Python decorators?
+What is Template Method pattern?
+What is Command pattern?
+What is Chain of Responsibility?
+What is Singleton?
+Why is Singleton often considered an anti-pattern?
+How would Python modules naturally act like singletons?
+What is Dependency Injection pattern?
+What is Service Layer pattern?
+When would you introduce a service layer in Django?
+12. Python Memory Management
+How does Python memory management work?
+What is reference counting?
+What happens when an object's reference count becomes zero?
+What is garbage collection?
+Why does Python need a garbage collector if it uses reference counting?
+What are reference cycles?
+How does the cyclic garbage collector work?
+What are the generations in Python garbage collection?
+How can you inspect garbage collection behavior?
+What is a memory leak in Python?
+Can Python applications have memory leaks despite garbage collection?
+What are common causes of memory growth in Python applications?
+What is object interning?
+What is small-integer caching?
+What is memory fragmentation?
+How would you investigate a Django application's growing memory usage?
+What tools can be used for Python memory profiling?
+What is tracemalloc?
+How would you identify which code path is allocating excessive memory?
+13. CPython and Python Internals
+What is CPython?
+What other Python implementations exist?
+What is PyPy?
+What is Jython?
+What is IronPython?
+What is the difference between Python language and CPython?
+What happens from source code to execution in CPython?
+What is the AST?
+What is bytecode?
+How can you inspect Python bytecode?
+What is the dis module?
+What is a Python frame object?
+What is the call stack?
+How does Python function-call overhead affect performance?
+What is sys.getrefcount()?
+What are interned strings?
+How are integers represented internally?
+Why can is appear to behave strangely for some integers or strings?
+What changes between Python versions can affect performance?
+14. GIL
+What is the Global Interpreter Lock?
+Why does CPython have a GIL?
+Does the GIL mean Python cannot execute concurrently?
+How does the GIL affect CPU-bound tasks?
+How does the GIL affect I/O-bound tasks?
+When should you use threading despite the GIL?
+When should you use multiprocessing?
+Do external C libraries always hold the GIL?
+Can NumPy operations release the GIL?
+How would you explain the GIL during a senior interview?
+What changes in newer Python implementations or builds are relevant to the GIL?
+How would you design a high-CPU Python workload?
+15. Threading
+What is a thread?
+What is multithreading?
+How do you create threads in Python?
+What is a race condition?
+What is thread safety?
+What is a mutex?
+What is threading.Lock?
+What is RLock?
+What is a semaphore?
+What is a condition variable?
+What is an event object?
+What is a barrier?
+What is deadlock?
+What conditions are required for deadlock?
+How do you avoid deadlocks?
+What is livelock?
+What is starvation?
+Is Python dictionary access thread-safe?
+Does atomic operation mean your business logic is thread-safe?
+What is ThreadPoolExecutor?
+How do you handle exceptions from worker threads?
+How would you gracefully shut down a thread pool?
+16. Multiprocessing
+What is multiprocessing?
+How is multiprocessing different from threading?
+What is ProcessPoolExecutor?
+What is process isolation?
+How do Python processes communicate?
+What are multiprocessing queues?
+What are pipes?
+What is shared memory?
+What is pickling in multiprocessing?
+What objects cannot easily be passed between processes?
+What is the difference between fork, spawn, and forkserver?
+Why does multiprocessing behave differently on Windows and Linux?
+Why is if __name__ == "__main__": important with multiprocessing?
+What is process startup overhead?
+When would multiprocessing be a bad choice?
+How would you run CPU-heavy image processing in a Django system?
+17. AsyncIO
+What is asynchronous programming?
+What problem does asyncio solve?
+What is an event loop?
+What is a coroutine?
+What does async def create?
+What does await do?
+What makes a function awaitable?
+What is a Task?
+What is a Future?
+What is the difference between coroutine, Task, and Future?
+What does asyncio.create_task() do?
+What happens if a created task is never awaited?
+What is asyncio.gather()?
+What is asyncio.wait()?
+What is TaskGroup?
+How is TaskGroup different from gather()?
+What is cancellation in asyncio?
+How should CancelledError be handled?
+What happens if blocking code is called inside an async function?
+How do you run blocking functions without blocking the event loop?
+What is asyncio.to_thread()?
+What is an async iterator?
+What is an async generator?
+What is async with?
+What is an async context manager?
+How would you limit concurrency in an async application?
+What is an asyncio semaphore?
+What are common async production bugs?
+How would you debug an event-loop-blocking problem?
+When should you avoid async code?
+18. Modules, Packages, and Imports
+What is a Python module?
+What is a package?
+What is __init__.py?
+Is __init__.py always required?
+What is a namespace package?
+How does Python resolve imports?
+What is sys.path?
+What is PYTHONPATH?
+What are absolute imports?
+What are relative imports?
+What causes circular imports?
+How would you fix circular imports?
+What does if __name__ == "__main__": mean?
+What is __name__?
+What is __all__?
+How does Python module caching work?
+What is sys.modules?
+Why is importing the same module multiple times normally inexpensive?
+19. Python Packaging
+What is pip?
+What is PyPI?
+What is a virtual environment?
+Why should virtual environments be used?
+What is venv?
+What is requirements.txt?
+What are pinned dependencies?
+What are transitive dependencies?
+What is dependency locking?
+What is pyproject.toml?
+What is the purpose of setup.py in older projects?
+What are wheels?
+What is an sdist?
+What is semantic versioning?
+What is dependency conflict?
+How would you manage Python dependencies in production?
+What is Poetry?
+What is Pipenv?
+How would you publish an internal Python package?
+20. Type Hints
+Why use type hints in Python?
+Are type hints enforced at runtime?
+What is Optional?
+What is Union?
+What does X | Y mean?
+What is Any?
+What is TypeVar?
+What are generics?
+What is Protocol?
+What is TypedDict?
+What is Literal?
+What is Final?
+What is ClassVar?
+What is Self?
+What is Never?
+What is a type guard?
+What is covariance?
+What is contravariance?
+What is invariance?
+What is mypy?
+What is pyright?
+How would you gradually add typing to a large legacy Python codebase?
+21. File Handling and Serialization
+How do you handle files safely in Python?
+What are file modes?
+What is the difference between text mode and binary mode?
+Why should files be opened using context managers?
+What is buffering?
+How do you process very large files?
+What is JSON serialization?
+What Python objects cannot be serialized directly to JSON?
+How would you serialize datetime objects?
+What is pickle?
+Why is untrusted pickle data dangerous?
+What is YAML?
+What security concerns exist with YAML deserialization?
+What is CSV handling in Python?
+How would you process a multi-gigabyte CSV without exhausting memory?
+22. Python Testing
+What is unit testing?
+What is integration testing?
+What is functional testing?
+What is end-to-end testing?
+What is regression testing?
+What is pytest?
+Why is pytest popular?
+What is a fixture?
+What fixture scopes exist in pytest?
+What is fixture dependency?
+What is parametrization?
+What is mocking?
+What is monkeypatching?
+What is the difference between Mock and MagicMock?
+What is patch()?
+Where should you patch a dependency?
+Why is patching in the wrong namespace a common mistake?
+What is a spy?
+What is a stub?
+What is a fake?
+What is test isolation?
+How do you test exceptions?
+How do you test async Python code?
+How would you test external API integrations?
+How would you test retry logic?
+What is code coverage?
+Why is 100% coverage not equal to good testing?
+What is mutation testing?
+What is property-based testing?
+What is Hypothesis?
+How would you test race conditions?
+How would you test multiprocessing code?
+How do you avoid flaky tests?
+23. Logging and Observability
+How does Python's logging module work?
+What are log levels?
+What is a Logger?
+What is a Handler?
+What is a Formatter?
+What is a Filter?
+Why should print() not be used for production logging?
+What is structured logging?
+Why is JSON logging useful?
+What should never be logged?
+How do you add correlation IDs to logs?
+What is request tracing?
+What is distributed tracing?
+What is OpenTelemetry?
+How would you trace a request across multiple Django microservices?
+How do you log exceptions correctly?
+How do you avoid duplicate logs in Python?
+How would you investigate a production incident using logs?
+24. Performance Optimization
+How do you profile Python code?
+What is cProfile?
+What is timeit?
+What is line profiling?
+What is memory profiling?
+How do you distinguish CPU bottlenecks from I/O bottlenecks?
+What are common Python performance mistakes?
+Why can excessive object creation hurt performance?
+Why are local-variable lookups faster than some global lookups?
+When should comprehensions be preferred over explicit loops?
+When should vectorized operations be preferred?
+What is algorithmic complexity?
+What is Big O?
+What is the complexity of list operations?
+What is the complexity of dictionary operations?
+What is the complexity of set operations?
+How would you optimize a function processing millions of records?
+When would you rewrite a performance-critical section in Cython?
+What is Numba?
+When should performance optimization begin?
+How do you prevent premature optimization?
+25. Database Fundamentals for Python Developers
+What is a database transaction?
+What are ACID properties?
+What are isolation levels?
+What is dirty read?
+What is non-repeatable read?
+What is phantom read?
+What is a lost update?
+What is optimistic locking?
+What is pessimistic locking?
+What is database deadlock?
+How do you handle database deadlocks?
+What is connection pooling?
+Why is connection pooling important?
+What is an index?
+What is a composite index?
+What is index selectivity?
+What is a covering index?
+Why can too many indexes hurt writes?
+What is an execution plan?
+What is an N+1 query?
+What is SQL injection?
+What are prepared statements?
+What is database normalization?
+When would you denormalize data?
+What is sharding?
+What is replication?
+What is read replica?
+What is eventual consistency?
+26. Django Fundamentals
+What is Django?
+Why is Django called a batteries-included framework?
+Explain Django's architecture.
+Is Django MVC or MVT?
+What is the difference between MVC and MVT?
+What is a Django project?
+What is a Django app?
+How do you decide when to create a separate Django app?
+What is manage.py?
+What is settings.py?
+What is urls.py?
+What is wsgi.py?
+What is asgi.py?
+What is WSGI?
+What is ASGI?
+What is the difference between WSGI and ASGI?
+How does a Django request flow work?
+Explain the complete lifecycle of an HTTP request in Django.
+How does Django resolve a URL?
+What is a URL dispatcher?
+What is a view?
+What is a template?
+What is context?
+What is a model?
+What is middleware?
+What are Django signals?
+What are Django management commands?
+How does Django load installed apps?
+What is AppConfig?
+What happens during Django startup?
+27. Django Settings and Configuration
+How should settings be managed across dev, staging, and production?
+Should secrets be stored inside settings.py?
+How do you manage Django secrets?
+What is SECRET_KEY?
+What happens if SECRET_KEY is exposed?
+What is DEBUG?
+Why must DEBUG=False in production?
+What is ALLOWED_HOSTS?
+What is CSRF_TRUSTED_ORIGINS?
+How would you split Django settings into multiple files?
+How would you use environment variables in Django?
+How would you validate required environment variables during startup?
+28. Django Models
+What is a Django model?
+How does a model map to a database table?
+What is a model field?
+What is primary_key=True?
+What primary key does Django create by default?
+What is BigAutoField?
+What is ForeignKey?
+What is OneToOneField?
+What is ManyToManyField?
+What is on_delete?
+Explain CASCADE.
+Explain PROTECT.
+Explain SET_NULL.
+Explain SET_DEFAULT.
+Explain DO_NOTHING.
+When would you use a custom through model?
+What is related_name?
+What is related_query_name?
+What is model inheritance?
+What is abstract model inheritance?
+What is multi-table inheritance?
+What is proxy model?
+When would you use a proxy model?
+What is the Meta class?
+How do you define database constraints in Django?
+What is UniqueConstraint?
+What is CheckConstraint?
+What is db_index?
+Should validation exist only in the Django model?
+What does clean() do?
+Does save() automatically call full_clean()?
+What is auto_now?
+What is auto_now_add?
+What problems can auto_now cause?
+How do you implement soft delete?
+What problems can soft delete create?
+How would you design an auditable base model?
+29. Django ORM
+What is the Django ORM?
+What is a QuerySet?
+Are QuerySets lazy?
+When is a QuerySet evaluated?
+What operations trigger QuerySet evaluation?
+Can an evaluated QuerySet be reused?
+What is QuerySet caching?
+What is filter()?
+What is exclude()?
+What is get()?
+What happens if get() finds zero rows?
+What happens if get() finds multiple rows?
+What is first()?
+What is last()?
+What is exists()?
+Why is exists() often better than len(queryset)?
+What is count()?
+What is values()?
+What is values_list()?
+What is only()?
+What is defer()?
+What is annotate()?
+What is aggregate()?
+What is an F() expression?
+What is a Q() object?
+When would you use Q() objects?
+How do F() expressions prevent race conditions?
+What is Case and When?
+What is Subquery?
+What is OuterRef?
+What is Exists expression?
+What are window functions in Django?
+What is select_related()?
+What is prefetch_related()?
+What is the difference between select_related() and prefetch_related()?
+When can prefetch_related() consume too much memory?
+What is Prefetch?
+What is the N+1 query problem?
+How do you detect N+1 problems in Django?
+What is bulk_create()?
+What is bulk_update()?
+Do Django signals run for bulk_create()?
+Does save() run when using QuerySet update()?
+When is QuerySet update() preferable?
+What is get_or_create()?
+Can get_or_create() have race conditions?
+What is update_or_create()?
+How do you perform row locking?
+What is select_for_update()?
+What does select_for_update(skip_locked=True) do?
+What does select_for_update(nowait=True) do?
+How do transactions interact with row locks?
+What is transaction.atomic()?
+What are nested atomic transactions?
+What are savepoints?
+What is transaction.on_commit()?
+Why might you use transaction.on_commit() with Celery?
+How do you write custom managers?
+What are custom QuerySets?
+How would you implement reusable query logic?
+How do you inspect generated SQL?
+How do you use QuerySet.explain()?
+How would you optimize a slow Django ORM query?
+30. Django Migrations
+What is a Django migration?
+What does makemigrations do?
+What does migrate do?
+What is a migration dependency?
+What is a schema migration?
+What is a data migration?
+What is RunPython?
+How do you reverse a data migration?
+What is a squashed migration?
+When should migrations be squashed?
+What causes migration conflicts?
+How do you resolve migration conflicts?
+What is a fake migration?
+What does --fake-initial do?
+How would you add a non-nullable column to a table containing hundreds of millions of rows?
+How do you perform zero-downtime database migrations?
+Why can adding a column with a default lock a large table?
+How would you rename a field safely in a production system?
+How would you deploy backward-compatible schema changes?
+How would you roll back a problematic migration?
+31. Django Views
+What is a function-based view?
+What is a class-based view?
+What are generic class-based views?
+When would you use FBVs instead of CBVs?
+What are mixins in Django CBVs?
+How does method dispatch work in CBVs?
+What is dispatch()?
+What is get_context_data()?
+What is get_queryset()?
+What is get_object()?
+What problems can overly complex CBVs create?
+Where should business logic live instead of inside a large Django view?
+32. Django Middleware
+What is Django middleware?
+Where does middleware execute in the request lifecycle?
+In what order does request middleware run?
+In what order does response middleware run?
+How do you create custom middleware?
+What responsibilities are appropriate for middleware?
+What responsibilities should not be placed in middleware?
+How would you implement a correlation-ID middleware?
+How would you implement request timing middleware?
+How would you implement tenant resolution middleware?
+How can poorly designed middleware hurt performance?
+33. Django Signals
+What are Django signals?
+What is pre_save?
+What is post_save?
+What is pre_delete?
+What is post_delete?
+What is m2m_changed?
+When should signals be used?
+Why can signals make large applications difficult to understand?
+What are alternatives to signals?
+How do you prevent duplicate signal registration?
+How do signals interact with transactions?
+Why can sending a Celery task directly from post_save be problematic?
+When should transaction.on_commit() be used with signals?
+34. Django Forms
+What is a Django Form?
+What is a ModelForm?
+What is the difference between Form and ModelForm?
+How does Django form validation work?
+What is cleaned_data?
+What is clean_<fieldname>()?
+What is form-level clean()?
+How would you add cross-field validation?
+What is CSRF protection in Django forms?
+When should you avoid ModelForms?
+35. Authentication and Authorization in Django
+How does Django authentication work?
+What is the Django User model?
+What is AbstractUser?
+What is AbstractBaseUser?
+When should you create a custom User model?
+Why should the custom User model normally be created at project start?
+What are groups?
+What are permissions?
+What are model-level permissions?
+What are object-level permissions?
+How does password hashing work in Django?
+Does Django store raw passwords?
+What is password salting?
+What is AUTHENTICATION_BACKENDS?
+How would you create a custom authentication backend?
+What is session authentication?
+How does Django session management work?
+Where can sessions be stored?
+What is session fixation?
+How does Django mitigate session fixation?
+What is authorization?
+What is RBAC?
+How would you implement multi-tenant authorization?
+How do you prevent users from accessing another customer's resources?
+36. Django Security
+What security features does Django provide?
+What is CSRF?
+How does Django CSRF protection work?
+What is XSS?
+How does Django help prevent XSS?
+What is SQL injection?
+How does Django ORM reduce SQL-injection risks?
+Can Django applications still be vulnerable to SQL injection?
+What is clickjacking?
+What is X-Frame-Options?
+What is HSTS?
+What are secure cookies?
+What is SESSION_COOKIE_SECURE?
+What is CSRF_COOKIE_SECURE?
+What is SESSION_COOKIE_HTTPONLY?
+What is SameSite cookie configuration?
+How should file uploads be secured?
+How would you prevent malicious file uploads?
+How do you protect secrets in production?
+How do you prevent mass assignment-like vulnerabilities in APIs?
+How do you secure administrative APIs?
+How do you implement rate limiting?
+How would you protect login endpoints from brute-force attacks?
+What is CORS?
+Is CORS an authentication mechanism?
+How should django-cors-headers be configured safely?
+Why is allowing all origins dangerous?
+What security headers would you configure in production?
+How would you audit a Django application for vulnerabilities?
+37. Django REST Framework Fundamentals
+What is Django REST Framework?
+Why use DRF instead of plain Django views?
+What is a serializer?
+What is Serializer?
+What is ModelSerializer?
+What is the difference between Serializer and ModelSerializer?
+What is serializer validation?
+What does is_valid() do?
+What is validated_data?
+What does serializer.save() do?
+What is create() in a serializer?
+What is update() in a serializer?
+What is field-level validation?
+What is object-level validation?
+What is SerializerMethodField?
+What performance problems can SerializerMethodField cause?
+What is nested serialization?
+How do you implement writable nested serializers?
+When should nested writes be avoided?
+What is source on a serializer field?
+What is read_only?
+What is write_only?
+What is partial=True?
+What is the difference between PUT and PATCH?
+38. DRF Views and ViewSets
+What is APIView?
+What is GenericAPIView?
+What are generic views?
+What is ViewSet?
+What is ModelViewSet?
+What is ReadOnlyModelViewSet?
+What is a Router?
+What is the difference between APIView and ViewSet?
+When would you use APIView?
+When would you use ModelViewSet?
+What is a custom action?
+What does the @action decorator do?
+How do you create collection-level custom actions?
+How do you create object-level custom actions?
+How would you separate query logic, permission logic, and business logic in DRF?
+39. DRF Authentication and Permissions
+What authentication mechanisms does DRF support?
+What is Basic Authentication?
+What is Session Authentication?
+What is Token Authentication?
+What is JWT authentication?
+What are access tokens?
+What are refresh tokens?
+Where should JWT tokens be stored on the frontend?
+What are the risks of localStorage for JWTs?
+How do you revoke JWTs?
+What is token rotation?
+What is a permission class?
+What is IsAuthenticated?
+What is IsAdminUser?
+What is AllowAny?
+How do you create custom permissions?
+What are object-level permissions?
+When are object-level permissions evaluated?
+How do you prevent IDOR vulnerabilities in DRF?
+Why must QuerySets also be restricted even when object permissions exist?
+40. DRF Throttling, Pagination, Filtering
+What is API throttling?
+What DRF throttling classes exist?
+Is DRF throttling sufficient for preventing DDoS?
+Where should production-grade rate limiting be implemented?
+What is pagination?
+What pagination styles does DRF support?
+What is page-number pagination?
+What is limit-offset pagination?
+What is cursor pagination?
+Why is cursor pagination useful for large datasets?
+What problems can offset pagination create?
+How do you implement filtering in DRF?
+What is django-filter?
+How do you implement searching?
+How do you implement ordering?
+How do you prevent users from sorting on arbitrary expensive fields?
+41. REST API Design
+What makes an API RESTful?
+What is a resource?
+How should REST URLs be designed?
+Should verbs be used in REST URLs?
+What is idempotency?
+Which HTTP methods are idempotent?
+What is the difference between POST and PUT?
+What is the difference between PUT and PATCH?
+What status code should a successful create return?
+What status code should successful deletion return?
+What is the difference between 400 and 422?
+What is the difference between 401 and 403?
+What does 404 mean?
+What does 409 Conflict represent?
+What does 429 mean?
+When should 503 be returned?
+How do you design standardized API error responses?
+How do you version APIs?
+URL versioning vs header versioning?
+How do you deprecate an API?
+How do you maintain backward compatibility?
+What is an idempotency key?
+How would you prevent duplicate payment requests?
+How do you implement API request correlation IDs?
+How do you handle long-running API operations?
+When should an API return 202 Accepted?
+42. Django Transactions and Concurrency
+What does transaction.atomic() provide?
+How do nested transactions work in Django?
+What is autocommit?
+What happens when an exception occurs inside atomic()?
+What is ATOMIC_REQUESTS?
+What are the disadvantages of ATOMIC_REQUESTS?
+How would you prevent two users from booking the same seat?
+How would you prevent overselling inventory?
+How would you use select_for_update()?
+How would optimistic concurrency control work in Django?
+How would you implement version-based locking?
+How do you handle duplicate requests arriving simultaneously?
+How would you protect a balance-transfer API from concurrent updates?
+What happens when a transaction holds a database lock for too long?
+How do you minimize lock contention?
+How would you investigate database deadlocks?
+43. Caching
+What is caching?
+Why use caching?
+What caching backends does Django support?
+What is Redis?
+Why is Redis commonly used with Django?
+What is Memcached?
+Redis vs Memcached?
+What is per-site caching?
+What is per-view caching?
+What is template fragment caching?
+What is low-level caching?
+What is cache-aside?
+What is write-through caching?
+What is write-behind caching?
+What is cache invalidation?
+Why is cache invalidation difficult?
+What is cache stampede?
+What is cache penetration?
+What is cache avalanche?
+How do you prevent cache stampedes?
+What is TTL?
+How do you decide cache TTL?
+What is stale-while-revalidate?
+How would you cache a highly requested Django API?
+What data should not be cached?
+How do you prevent one tenant from receiving another tenant's cached data?
+How would you design cache keys?
+How would you invalidate cache after model changes?
+Should you always use signals for cache invalidation?
+44. Redis Deep Dive
+What data structures does Redis support?
+When would you use Redis strings?
+When would you use Redis hashes?
+When would you use Redis lists?
+When would you use Redis sets?
+When would you use sorted sets?
+How would you build a leaderboard using Redis?
+How does Redis expiration work?
+What are Redis eviction policies?
+What happens when Redis runs out of memory?
+What is Redis persistence?
+What is RDB?
+What is AOF?
+What are Redis transactions?
+What is WATCH?
+What is Redis distributed locking?
+What are the problems with naive Redis locks?
+What is Redlock?
+When would you avoid distributed locks?
+How would Redis be deployed for high availability?
+45. Celery
+What is Celery?
+Why would you use Celery with Django?
+What is a Celery worker?
+What is a Celery broker?
+What brokers can Celery use?
+What is a result backend?
+Is a result backend always required?
+What is a Celery task?
+What does .delay() do?
+What does .apply_async() do?
+How do retries work in Celery?
+How do you configure retry backoff?
+What is acks_late?
+What is task acknowledgement?
+What is task prefetch?
+What is worker concurrency?
+What is Celery Beat?
+What are periodic tasks?
+What is a Celery chain?
+What is a group?
+What is a chord?
+What is a canvas?
+What is an idempotent Celery task?
+Why should background tasks ideally be idempotent?
+What happens if a worker crashes after processing but before acknowledging a task?
+How do you prevent duplicate task execution from causing corruption?
+How do you monitor Celery workers?
+What is Flower?
+How do you route Celery tasks to different queues?
+How would you separate CPU-heavy and I/O-heavy workers?
+How do you handle poisoned messages?
+How would you implement a dead-letter strategy around Celery?
+Why should tasks generally receive IDs rather than huge model objects?
+How do database transactions interact with Celery task publishing?
+Why use transaction.on_commit() before publishing a task?
+46. Django Channels and WebSockets
+What is Django Channels?
+What problem does Channels solve?
+What is a WebSocket?
+How is WebSocket different from HTTP?
+What is an ASGI server?
+What is a Channel Layer?
+Why is Redis frequently used with Django Channels?
+What is a Consumer?
+What is an AsyncWebsocketConsumer?
+How do you authenticate WebSocket connections?
+How do you scale WebSocket connections across multiple servers?
+How do you handle disconnected clients?
+How do you implement WebSocket authorization?
+How do you prevent a client from subscribing to unauthorized channels?
+WebSocket vs Server-Sent Events?
+When would you avoid WebSockets?
+47. Django Performance
+A Django API is taking 4 seconds. How do you investigate it?
+How do you identify slow SQL queries?
+How would you detect N+1 queries?
+How do select_related() and prefetch_related() improve performance?
+How would you optimize serializer performance?
+How can nested serializers hurt performance?
+How can excessive middleware affect latency?
+How can signals affect performance?
+How can database connection exhaustion occur?
+What is CONN_MAX_AGE?
+When should persistent database connections be used?
+How do you tune Gunicorn worker counts?
+How do you choose between sync and async workers?
+What metrics would you monitor for a Django service?
+How would you profile a slow production endpoint?
+How would you reduce p95 latency?
+How would you reduce p99 latency?
+What could cause latency spikes even when average latency looks good?
+How do connection pools affect performance?
+How would you scale Django to millions of requests per day?
+48. Gunicorn, Uvicorn, WSGI, ASGI
+What is Gunicorn?
+What is Uvicorn?
+What is Daphne?
+Gunicorn vs Uvicorn?
+What is a Gunicorn worker?
+What worker classes does Gunicorn support?
+What is a sync worker?
+What is a gevent worker?
+What is an ASGI worker?
+How do you calculate the number of Gunicorn workers?
+What does worker timeout mean?
+What happens if a worker is killed during a request?
+What is graceful shutdown?
+Why is graceful shutdown important during deployments?
+How should health checks behave during shutdown?
+How do Kubernetes termination signals affect Django workers?
+49. Nginx and Reverse Proxy
+Why is Nginx used in front of Django?
+What is a reverse proxy?
+What is TLS termination?
+What is proxy buffering?
+What is request-body size configuration?
+How would you serve static files?
+How would you serve user-uploaded media?
+Should Django serve static files in high-traffic production environments?
+What is X-Forwarded-For?
+What is X-Forwarded-Proto?
+How should Django be configured behind a proxy?
+What security problems can arise if forwarded headers are trusted incorrectly?
+50. Docker and Django
+How would you containerize a Django application?
+What should a production Django Dockerfile contain?
+Why use a multi-stage Docker build?
+Why should containers not run as root?
+What should go into .dockerignore?
+Should migrations execute when the container starts?
+What problems can occur if every replica runs migrations simultaneously?
+How should static files be collected?
+How do you manage environment variables inside containers?
+How do you handle application secrets in containers?
+How do you reduce Docker image size?
+What is container health checking?
+What is the difference between readiness and liveness?
+51. Kubernetes for Django Developers
+What is a Pod?
+What is a Deployment?
+What is a Service?
+What is an Ingress?
+How would you deploy Django on Kubernetes?
+How do you scale Django Pods?
+What is Horizontal Pod Autoscaling?
+What metrics would you use for autoscaling?
+Why may CPU-based scaling be insufficient?
+How do readiness probes work?
+How do liveness probes work?
+What should happen to traffic during a deployment?
+How do rolling deployments work?
+How do you perform zero-downtime deployment?
+What is a ConfigMap?
+What is a Secret?
+How would you run Celery workers in Kubernetes?
+How would you run Celery Beat safely?
+Why should only one Beat scheduler normally run?
+How do you run database migrations in Kubernetes?
+52. Microservices with Python/Django
+When should a Django monolith be split into microservices?
+What problems do microservices solve?
+What problems do microservices introduce?
+How do services communicate synchronously?
+How do services communicate asynchronously?
+REST vs messaging?
+What is service ownership?
+Should multiple microservices share one database?
+What is database-per-service?
+How do you handle transactions across microservices?
+What is a distributed transaction?
+Why is two-phase commit often avoided?
+What is Saga pattern?
+What is choreography?
+What is orchestration?
+How do you handle compensation in a Saga?
+What is eventual consistency?
+How do you handle duplicate events?
+What is event idempotency?
+What is the transactional outbox pattern?
+What problem does the outbox pattern solve?
+What is an inbox pattern?
+What is CDC?
+What is correlation ID?
+What is distributed tracing?
+How do you trace a request through multiple Django services?
+What is service discovery?
+What is an API gateway?
+What responsibilities should an API gateway handle?
+What responsibilities should not be placed in an API gateway?
+53. Messaging
+Queue vs topic?
+What is point-to-point messaging?
+What is publish-subscribe?
+What is at-most-once delivery?
+What is at-least-once delivery?
+What is exactly-once delivery?
+Is true exactly-once processing always possible?
+What is message acknowledgement?
+What is visibility timeout?
+What is a dead-letter queue?
+What is retry policy?
+What is exponential backoff?
+What is jitter?
+What is a poison message?
+How do you handle poison messages?
+How do you make consumers idempotent?
+How do you preserve message ordering?
+What trade-offs come with ordered message processing?
+RabbitMQ vs Kafka?
+Kafka vs traditional message queue?
+When would you use Redis Streams?
+How would you design event-driven Django services?
+54. API Resilience
+What is timeout?
+Why should every outbound network call have a timeout?
+What is retry?
+When should an operation not be retried?
+What is exponential backoff?
+What is jitter?
+What is Circuit Breaker pattern?
+What states does a circuit breaker have?
+What is Bulkhead pattern?
+What is fallback?
+What is rate limiting?
+What is load shedding?
+What is backpressure?
+How would you stop one downstream service failure from taking down your Django API?
+What is a retry storm?
+How do you prevent retry storms?
+Why should client and server retry policies be coordinated?
+55. Senior Django Architecture Questions
+How would you structure a Django codebase with 30+ business modules?
+Where should business logic live in Django?
+Views vs serializers vs models vs services: what belongs where?
+When does a model become a fat model?
+What is the fat-model/thin-view approach?
+What are its limitations?
+When would you introduce domain services?
+When would you introduce repositories?
+Should Django ORM models also be domain models?
+How would you enforce boundaries between Django apps?
+How would you prevent circular dependencies between apps?
+How would you organize shared utilities?
+How would you prevent a utils.py file from becoming a dumping ground?
+How do you design reusable Django applications?
+How would you handle feature flags?
+How would you implement audit logging?
+How would you implement soft deletion?
+How would you implement multi-tenancy?
+Database-per-tenant vs schema-per-tenant vs shared-schema multi-tenancy?
+How would you enforce tenant isolation?
+How do you prevent cross-tenant data leaks?
+How would you design an enterprise RBAC system?
+How would you design hierarchical roles?
+How would you design object-level permissions?
+56. Production Scenario Questions
+Your Django API suddenly has 10x traffic. What do you check first?
+CPU is 95%, but database usage is low. How do you investigate?
+CPU is low, but API latency is high. What could be happening?
+Database CPU reaches 100%. How do you investigate?
+Redis latency suddenly increases. What do you check?
+Celery queue depth keeps increasing. What could be wrong?
+Celery workers are running but tasks are not completing. How do you debug it?
+One endpoint is generating thousands of SQL queries per request. How would you fix it?
+Application memory increases continuously over several days. How do you investigate?
+Gunicorn workers repeatedly restart. What could cause this?
+Users receive intermittent 502 errors. What components would you inspect?
+Users receive intermittent 504 errors. What does that suggest?
+A third-party API becomes slow. How would you protect your system?
+A third-party API goes completely down. How should your application behave?
+Thousands of users retry the same failed action simultaneously. What could happen?
+How would you protect the backend from a retry storm?
+A deployment contains a migration that takes 20 minutes. How do you handle it?
+New code expects a database column that old instances do not know about. How do you deploy safely?
+A critical bug appears immediately after deployment. What is your rollback strategy?
+How do you implement feature flags for risky releases?
+How do you perform canary deployments?
+57. Real-Time Concurrency Scenarios
+Two users try to book the same bus seat simultaneously. How would you handle it?
+Two users try to buy the final item in inventory simultaneously. How would you handle it?
+Two requests try to debit the same wallet simultaneously.
+Two administrators update the same configuration simultaneously.
+Two workers consume the same logical event.
+A client retries a POST request after a timeout, but the first request may already have succeeded.
+A Celery task executes twice.
+A webhook provider sends the same webhook five times.
+Two background jobs attempt to generate the same report.
+Ten workers try to process the same scheduled job.
+How would you use idempotency keys in these scenarios?
+When would you use database uniqueness constraints?
+When would you use select_for_update()?
+When would you use optimistic locking?
+When would you use a distributed lock?
+When should distributed locking be avoided?
+58. Django Database Scaling
+How do you configure multiple databases in Django?
+What is a database router?
+How would you use read replicas with Django?
+What consistency issue can occur after writing to the primary and immediately reading from a replica?
+What is replica lag?
+How do you handle read-after-write consistency?
+How would you shard a Django database?
+Does Django ORM natively make sharding simple?
+How would you partition a very large table?
+What is PostgreSQL table partitioning?
+How would you archive historical records?
+How would you handle a table with billions of rows?
+How would you optimize time-series queries?
+When would you move some data to Elasticsearch/OpenSearch?
+59. Search
+When would you use PostgreSQL full-text search?
+When would you use Elasticsearch or OpenSearch?
+What is an inverted index?
+What is tokenization?
+What is stemming?
+What is relevance scoring?
+What is eventual consistency in a search index?
+How would you keep Django database data synchronized with a search engine?
+What happens if index updates fail?
+How would you rebuild a search index with no downtime?
+60. Django Async
+Does Django support async views?
+How do async Django views work?
+Can every part of Django be used asynchronously?
+What is sync-to-async adaptation?
+What is sync_to_async?
+What is async_to_sync?
+What problems occur when synchronous ORM calls are made incorrectly from async code?
+When should you use async Django?
+When would async Django provide little benefit?
+How would you handle thousands of slow external API calls efficiently?
+61. Python Code Quality
+What is PEP 8?
+What is PEP 257?
+What is a linter?
+What is Ruff?
+What is Flake8?
+What is Pylint?
+What is Black?
+What is isort?
+Why use pre-commit hooks?
+What checks would you configure in a senior Python project?
+How do you maintain code quality in a large team?
+What makes a good code review?
+What Python code smells do you commonly look for?
+What is cyclomatic complexity?
+When should a function be refactored?
+How do you handle a 1,000-line Django view/service file?
+62. Git and CI/CD for Python/Django
+What should happen in a Django CI pipeline?
+When should linting run?
+When should unit tests run?
+When should integration tests run?
+When should security scanning run?
+How do you handle migrations in CI/CD?
+How do you validate migrations before deployment?
+How would you prevent untested migrations from reaching production?
+What is blue-green deployment?
+What is canary deployment?
+What is rolling deployment?
+How would you roll back Django code when a migration has already executed?
+What makes database rollback harder than application rollback?
+How would you design backward-compatible releases?
+63. Security — Senior Scenarios
+A user changes /users/100/orders/10 to /users/101/orders/10 and receives another user's data. What vulnerability is this?
+How would you prevent this in Django/DRF?
+An attacker sends a script through an API field that later renders in HTML. What vulnerability exists?
+An attacker tries ' OR 1=1 -- in a request field. How does Django normally handle it?
+A malicious user uploads a .jpg that actually contains executable content. What controls would you implement?
+A JWT is stolen. How do you limit the damage?
+A refresh token is stolen. How do you respond?
+Your Django secret key was committed to GitHub. What should you do?
+Your database password appears in application logs. What should you do?
+How would you rotate secrets without downtime?
+How would you design password reset securely?
+How would you prevent enumeration of registered email addresses?
+How would you protect OTP endpoints?
+How would you secure webhooks?
+How would you verify webhook signatures?
+How do you prevent replay attacks?
+64. Python/Django System Design Questions
+Design a scalable e-commerce backend using Django.
+Design a bus-ticket booking system using Django.
+Design an online payment service.
+Design a wallet service.
+Design an order-management system.
+Design an inventory-management system.
+Design a notification service.
+Design a real-time chat backend.
+Design a URL shortener.
+Design a file-upload service.
+Design a report-generation system.
+Design a background job-processing platform.
+Design a webhook delivery platform.
+Design an API rate-limiting service.
+Design a multi-tenant SaaS application in Django.
+Design an authentication service.
+Design an RBAC service.
+Design an audit-log service.
+Design a scheduling service.
+Design a search service.
+Design an email/SMS notification service.
+Design a high-volume event-processing system.
+Design a data-import service handling million-row files.
+Design a PDF-report generation architecture.
+65. Architecture Follow-Up Questions
+Why did you choose Django for this system?
+When would FastAPI be preferable to Django?
+When would Flask be preferable?
+When would you use Django and FastAPI together?
+Where would you use asynchronous processing?
+Which operations should remain synchronous?
+Where would you introduce Redis?
+Where would you introduce a message queue?
+Which data belongs in PostgreSQL?
+Which data could belong in MongoDB?
+Which data could belong in Redis?
+Which data could belong in Elasticsearch?
+How would you prevent a single point of failure?
+How would you make the application stateless?
+How would you scale horizontally?
+How would you handle sessions while horizontally scaling?
+How would you perform disaster recovery?
+How would you design backups?
+How would you define RPO?
+How would you define RTO?
+How would you monitor this system?
+Which SLIs would you measure?
+Which SLOs would you define?
+66. Senior Experience Questions
+Describe the most complex Python system you have designed.
+What architecture decisions did you personally make?
+What was the largest production incident you handled?
+How did you identify the root cause?
+What did you change to prevent recurrence?
+Tell me about a performance problem you solved.
+Tell me about a database bottleneck you solved.
+Tell me about a race condition you encountered.
+Tell me about a memory leak you investigated.
+Tell me about a difficult production deployment.
+Tell me about a migration that went wrong.
+Tell me about a design decision you later regretted.
+How do you decide between refactoring and rewriting?
+How do you evaluate technical debt?
+How do you prioritize technical debt against product features?
+How do you review another senior engineer's code?
+What do you expect from a senior Python developer?
+What do you expect from a tech lead?
+How do you mentor junior Python developers?
+How do you communicate architecture decisions to non-technical stakeholders?
+How do you document architectural decisions?
+What is an ADR?
+How do you handle disagreements about architecture?
+67. Python Tricky Interview Questions
+What happens when a mutable object is used as a default argument?
+Why can [[]] * 3 create unexpected behavior?
+What is the difference between a = b and a = b.copy()?
+Why can is appear to work for some integers and fail for others?
+What happens when modifying a dictionary while iterating over it?
+What happens when modifying a list while iterating over it?
+Why do closures inside loops sometimes capture the same final variable?
+What happens when return exists inside finally?
+Can finally suppress an exception?
+What happens when __eq__ is implemented without __hash__?
+Why is bool a subclass of int?
+What is the output ordering of stacked decorators?
+What happens when a generator is exhausted?
+Can an exhausted generator be restarted?
+Why can deep copy fail for some objects?
+What happens if __init__ returns a value?
+Can __new__ return an instance of another class?
+What happens when __getattribute__ is implemented incorrectly?
+Why can circular imports sometimes work and sometimes fail?
+68. Django Tricky Interview Questions
+Does Model.save() call full_clean() automatically?
+Do signals execute when using QuerySet update()?
+Do signals execute with bulk_create()?
+Does delete() always call model delete() for each row?
+When exactly does QuerySet evaluation occur?
+Why might len(queryset) be worse than count()?
+Why might calling exists() and then iterating cause two queries?
+Why can prefetch_related() still result in unexpected additional queries?
+How can serializer code accidentally create N+1 queries?
+Can get_or_create() create duplicates?
+When is select_for_update() ineffective?
+What happens if select_for_update() is called outside a transaction?
+Why can Django signals fire before the transaction commits?
+Why can a Celery task fail to find a database row created immediately before it was queued?
+Why can using ATOMIC_REQUESTS hurt performance?
+Why can database replicas return stale data?
+What happens if migration state and actual database schema diverge?
+What problems occur when multiple instances run migrations concurrently?
+Why might a Django app work with DEBUG=True but fail with DEBUG=False?
+69. Staff/Senior-Level Architecture Challenges
+Your monolithic Django application has 200 models and 150 APIs. When would you split it?
+How would you determine service boundaries?
+Would you split by technical layer or business domain?
+How would Domain-Driven Design influence Django app boundaries?
+What is bounded context?
+What is an aggregate?
+What is aggregate root?
+How does transactional consistency affect aggregate design?
+How do you migrate from a monolith to microservices incrementally?
+What is Strangler Fig pattern?
+How would you extract authentication from a monolith?
+How would you extract notifications?
+How would you extract report generation?
+How would you handle cross-service joins after decomposition?
+How do you maintain consistency across service-owned databases?
+How would you design contracts between teams?
+How do you version events?
+How do you evolve event schemas without breaking consumers?
+How would you enforce backward compatibility?
+How do you prevent an architecture from becoming distributed spaghetti?
+70. Final 8-Year Experience Deep-Dive Questions
+Walk me through a Python request from the operating system receiving a TCP connection until the Django response reaches the client.
+Walk me through an API request from Nginx → Gunicorn/Uvicorn → Django middleware → URL resolver → view → service → ORM → PostgreSQL → response.
+Walk me through what happens internally when Django executes a QuerySet.
+Walk me through what happens when a transaction is committed.
+Walk me through what happens when two concurrent transactions update the same row.
+Walk me through a Celery task from publishing through broker delivery, worker execution, acknowledgement, retry, and failure.
+Walk me through how Django authentication works from login through session validation.
+Walk me through JWT authentication from login through access-token expiration and refresh.
+Walk me through Django's startup process.
+Walk me through Django middleware execution.
+Walk me through Django migrations in a production deployment.
+Walk me through Python's memory allocation and garbage collection.
+Walk me through how a Python dictionary performs a lookup.
+Walk me through how an async Python request is scheduled on the event loop.
+Walk me through how you would diagnose a memory leak in production.
+Walk me through how you would diagnose a slow Django API.
+Walk me through how you would diagnose high database CPU.
+Walk me through how you would diagnose increasing Celery queue depth.
+Walk me through how you would deploy Django without downtime.
+Walk me through how you would safely migrate a table containing hundreds of millions of rows.
+Walk me through how you would design a Django system supporting 10 million users.
+Walk me through how you would handle 10,000 requests per second.
+Walk me through how you would build a highly available Django architecture across multiple availability zones.
+Walk me through how you would handle region failure.
+Walk me through how you would design an idempotent API.
+Walk me through how you would design reliable asynchronous processing where messages may be delivered more than once.
